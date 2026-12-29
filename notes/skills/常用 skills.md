@@ -9,12 +9,6 @@ skills add mattpocock/skills -y -g -a universal -s retro writing-for-agents hand
 skills add Plasticine-Yang/skills -y -g -a universal -s plasticine-design
 ```
 
-## 清理存量 skills
-
-```shell
-skills rm -g answer-me-with-text align-first archify banner-design brand design design-system slides ui-styling ui-ux-pro-max
-```
-
 # skills 列表
 
 ## UI
